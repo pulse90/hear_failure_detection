@@ -1,11 +1,4 @@
-"""
-generate_data.py
-Generates a synthetic heart failure dataset that mirrors the real Kaggle dataset.
-Use this for development if you haven't downloaded the Kaggle dataset yet.
 
-Real dataset: https://www.kaggle.com/datasets/andrewmvd/heart-failure-clinical-data
-Run: python src/generate_data.py
-"""
 
 import numpy as np
 import pandas as pd
